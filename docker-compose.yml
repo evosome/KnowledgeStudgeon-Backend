@@ -135,6 +135,7 @@ services:
       - "8080:80"
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./game/build/web:/usr/share/nginx/game:ro
     depends_on:
       app:
         condition: service_healthy
