@@ -1,0 +1,14 @@
+# Исключаем из контекста сборки (контекст = корень проекта)
+.git/
+backend/target/
+backend/.idea/
+gateway/target/
+gateway/.idea/
+leaderboard/.venv/
+leaderboard/__pycache__/
+game/node_modules/
+game/build/
+game/.vite/
+keys/
+docs/
+*.iml
